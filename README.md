@@ -55,4 +55,16 @@ Every resource in this repository is fully automated via code—**zero configura
    terraform init
    terraform apply
    ```
+# Project 1: Serverless Cloud Resume
+
+## 🌐 Live Verification
+* **Live Demo URL:** [https://cloudfront.net](https://cloudfront.net)
+
+## 🏗️ Architecture Diagram
+![Project 1 Blueprint](./architecture-diagram.png)
+
+## 🛠️ Verification Steps
+1. The S3 bucket permissions explicitly block 100% of public internet access.
+2. Attempting to access the S3 bucket directly results in a `403 Access Denied` error.
+3. Accessing the CloudFront CDN URL successfully establishes a secure HTTPS connection and renders the frontend resume asset.
 
